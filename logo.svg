@@ -1,28 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1530"/>
-      <stop offset="1" stop-color="#05080f"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#00e5f5" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#00e5f5" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="bolt" x1="0" y1="0" x2="0.35" y2="1">
-      <stop offset="0" stop-color="#00e5f5"/>
-      <stop offset="1" stop-color="#2f6bff"/>
-    </linearGradient>
-    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
-      <path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="2"/>
-    </pattern>
-    <clipPath id="sq"><rect width="512" height="512" rx="112"/></clipPath>
-  </defs>
-  <g clip-path="url(#sq)">
-    <rect width="512" height="512" fill="url(#bg)"/>
-    <rect width="512" height="512" fill="url(#grid)"/>
-    <circle cx="256" cy="262" r="230" fill="url(#glow)"/>
-  </g>
-  <!-- the bolt from the website's logo (22x30 grid), scaled up and filled -->
-  <path transform="translate(256 262) scale(12.4) translate(-11 -15)" d="M13 1 3 17h7l-2 12 11-17h-7z"
-        fill="url(#bolt)" stroke="#bff9ff" stroke-opacity="0.35" stroke-width="0.35" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a3a"/><stop offset="1" stop-color="#05080f"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e5f5"/><stop offset="1" stop-color="#2f6bff"/></linearGradient><radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#00e5f5" stop-opacity="0.25"/><stop offset="1" stop-color="#00e5f5" stop-opacity="0"/></radialGradient><clipPath id="sq"><rect width="512" height="512" rx="112"/></clipPath></defs><g clip-path="url(#sq)"><rect width="512" height="512" fill="url(#bg)"/><circle cx="318" cy="194" r="190" fill="url(#glow)"/></g>
+<line x1="132" y1="380" x2="290" y2="222" stroke="url(#g)" stroke-width="40" stroke-linecap="round"/>
+<line x1="132" y1="380" x2="176" y2="336" stroke="#ffffff" stroke-opacity="0.9" stroke-width="40" stroke-linecap="round"/>
+<path d="M330 92 C338 150 352 164 410 172 C352 180 338 194 330 252 C322 194 308 180 250 172 C308 164 322 150 330 92Z" fill="#ffffff"/>
+<path d="M410 262 C413 284 418 289 440 292 C418 295 413 300 410 322 C407 300 402 295 380 292 C402 289 407 284 410 262Z" fill="#00e5f5"/>
+<circle cx="226" cy="132" r="9" fill="#00e5f5"/>
 </svg>
