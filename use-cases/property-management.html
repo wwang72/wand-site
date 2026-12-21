@@ -66,6 +66,8 @@ aside.side{position:sticky;top:88px}
 .next h4{margin:0 0 8px;font:600 14px Inter;color:var(--mut)}
 .next.bottom{display:none}
 .next a{display:block;text-decoration:none;padding:4px 0;color:#c6ccd8}.next a:hover{color:var(--cy)}
+.vid{display:block;width:100%;height:auto;aspect-ratio:1/1;border-radius:14px;border:1px solid var(--line);margin-bottom:20px;background:#05080f}
+@media(prefers-reduced-motion:reduce){.vid{display:none}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
 .card{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink);background:#0b111e;border:1px solid var(--line);border-radius:14px;padding:26px 24px;transition:border-color .15s,transform .15s}
 .card:hover{border-color:#00e5f566;transform:translateY(-2px)}
@@ -134,7 +136,7 @@ footer a{color:#8b93a7}
 <h2>Where to start</h2>
 <p>Run the late-rent check on last month. You already know the answer, so you'll see straight away whether Wand got it right, and next month it can run on its own.</p>
 <div class="next bottom"><h4>More use cases</h4><a href="/use-cases/sales.html">📈 Sales</a><a href="/use-cases/finance.html">💰 Finance</a><a href="/use-cases/operations.html">⚙️ Operations</a><a href="/use-cases/marketing.html">📣 Marketing</a><a href="/use-cases/hr.html">🧑‍💼 HR &amp; recruiting</a><a href="/use-cases/customer-support.html">💬 Customer support</a><a href="/use-cases/management.html">🧭 Management</a></div></article>
-    <aside class="side"><div class="win" role="img" aria-label="Wand app window. The user asks: Who&#x27;s late on rent this month, and which leases end in the next 90 days? Wand shows its steps and replies.">
+    <aside class="side"><video class="vid" src="/media/wand-ad-property.mp4" poster="/media/wand-ad-property.jpg" autoplay muted loop playsinline preload="metadata" width="720" height="720" aria-label="Wand finds tenants who are late on rent, logs a repair request, and answers a tenant question"></video><div class="win" role="img" aria-label="Wand app window. The user asks: Who&#x27;s late on rent this month, and which leases end in the next 90 days? Wand shows its steps and replies.">
   <div class="wtop"><span>●●●</span><span class="t">Wand</span><span class="model">Claude</span></div>
   <div class="wbody">
     <div class="msg">Who&#x27;s late on rent this month, and which leases end in the next 90 days?</div>

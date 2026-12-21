@@ -83,6 +83,18 @@ h2{font-size:clamp(34px,4.6vw,52px);line-height:1.05;font-weight:600;margin:0 0 
 .all{display:inline-block;margin-top:28px;color:#c6ccd8}
 #uc-win .wbody{min-height:330px}
 @media(max-width:760px){#use-cases .uc{grid-template-columns:1fr}}
+/* watch */
+.watch{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;max-width:1080px;margin:0 auto}
+.watch-main{max-width:1080px;margin:0 auto 28px}
+.watch .watch-main video{aspect-ratio:16/9}
+.watch .watch-main{margin:0 auto 28px}
+.watch figure{margin:0;background:#0b111e;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 30px 80px -50px #00e5f5aa}
+.watch video{display:block;width:100%;height:auto;aspect-ratio:1/1;background:#05080f}
+.watch figcaption{padding:16px 20px 18px}
+.watch figcaption b{display:block;font-size:17px;font-weight:600;margin-bottom:2px}
+.watch figcaption span{color:var(--mut);font-size:15px}
+#watch h2,#watch .eyebrow,#watch .sub{text-align:center}
+#watch .sub{margin-left:auto;margin-right:auto}
 /* pricing */
 .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:stretch}
 .plan{background:#0b111e;border:1px solid var(--line);border-radius:16px;padding:30px 28px;display:flex;flex-direction:column;gap:14px;position:relative}
@@ -132,9 +144,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <p class="lead">Wand is the AI agent that browses the web, writes documents, manages your calendar, sends emails, runs code, and controls your desktop — all from a single command.</p>
   <div class="cta">
     <a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg>Download Wand</a>
-    <a class="btn gh" href="#demo">See it in action<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+    <a class="btn gh" href="#watch">See it in action<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
   </div>
 </div></header>
+
+<section class="band" id="watch"><div class="wrap">
+  <div class="eyebrow">Watch Wand work</div>
+  <h2>Ask once. Get it done.</h2>
+  <p class="sub">Wand works on your PC the way you do: it reads the screen, clicks, types, and asks before it sends.</p>
+  <div class="watch"><figure class="watch-main">
+      <video data-src="media/wand-demo-cua.mp4" poster="media/wand-demo-cua.jpg" muted loop playsinline preload="none" width="1280" height="720" aria-label="Demo: Wand opens client emails in a mail app, checks a vacancy spreadsheet, types replies, asks before sending, and leaves a rent negotiation for the owner"></video>
+      <figcaption><b>Answering client inquiries, on screen</b><span>Wand opens each email, checks your vacancy list, writes the reply and asks before sending. Anything tricky, it leaves for you.</span></figcaption>
+  </figure></div>
+  <div class="watch">
+    <figure>
+      <video data-src="media/wand-ad-property.mp4" poster="media/wand-ad-property.jpg" muted loop playsinline preload="none" width="720" height="720" aria-label="Wand finds tenants who are late on rent, logs a repair request, and answers a tenant question"></video>
+      <figcaption><b>Property management and support</b><span>Late rent, repair requests and tenant questions, handled.</span></figcaption>
+    </figure>
+    <figure>
+      <video data-src="media/wand-ad.mp4" poster="media/wand-ad.jpg" muted loop playsinline preload="none" width="720" height="720" aria-label="Wand doing property, sales and finance tasks"></video>
+      <figcaption><b>Sales, finance and more</b><span>Follow-ups, reports and spreadsheets, made for you.</span></figcaption>
+    </figure>
+  </div>
+</div></section>
 
 <section class="band" id="features"><div class="wrap">
   <div class="eyebrow">Features</div>
@@ -308,6 +340,17 @@ tabs.addEventListener("keydown",e=>{const n=tabs.children.length,c=[...tabs.chil
 show(0);
 document.getElementById("yr").textContent=new Date().getFullYear();
 }
+</script>
+<script>
+// Load and play the demo videos only while they're on screen (like a GIF, but much smaller).
+(function(){
+  var vids=document.querySelectorAll("#watch video");
+  var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
+    if(e.isIntersecting){if(!v.src){v.src=v.dataset.src;}if(!reduce){v.play().catch(function(){});}else{v.controls=true;}}
+    else if(v.src){v.pause();}});},{rootMargin:"200px"});
+  vids.forEach(function(v){io.observe(v);});
+})();
 </script>
 </body>
 </html>

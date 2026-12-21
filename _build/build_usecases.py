@@ -59,6 +59,8 @@ aside.side{position:sticky;top:88px}
 .next h4{margin:0 0 8px;font:600 14px Inter;color:var(--mut)}
 .next.bottom{display:none}
 .next a{display:block;text-decoration:none;padding:4px 0;color:#c6ccd8}.next a:hover{color:var(--cy)}
+.vid{display:block;width:100%;height:auto;aspect-ratio:1/1;border-radius:14px;border:1px solid var(--line);margin-bottom:20px;background:#05080f}
+@media(prefers-reduced-motion:reduce){.vid{display:none}}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
 .card{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink);background:#0b111e;border:1px solid var(--line);border-radius:14px;padding:26px 24px;transition:border-color .15s,transform .15s}
 .card:hover{border-color:#00e5f566;transform:translateY(-2px)}
@@ -111,6 +113,17 @@ FOOT = """<footer><div class="wrap"><span>© 2026 Wand</span><span><a href="/">H
 </html>
 """
 
+# Pages that also show a short demo video (from marketing/ad in the app repo).
+VIDEOS = {
+    "property-management": ("property", "Wand finds tenants who are late on rent, logs a repair request, and answers a tenant question"),
+    "customer-support": ("property", "Wand answers a customer question, logs a request, and drafts follow-ups"),
+}
+
+def video(c):
+    v = VIDEOS.get(c["slug"])
+    if not v: return ""
+    return f"""<video class="vid" src="/media/wand-ad-{v[0]}.mp4" poster="/media/wand-ad-{v[0]}.jpg" autoplay muted loop playsinline preload="metadata" width="720" height="720" aria-label="{html.escape(v[1])}"></video>"""
+
 def demo(c):
     d = c["demo"]
     steps = "".join(
@@ -149,7 +162,7 @@ def article(c, others):
   <p class="lead">{html.escape(c['lead'])}</p>
   <div class="art">
     <article class="body">{c['body']}<div class="next bottom"><h4>More use cases</h4>{nxt}</div></article>
-    <aside class="side">{demo(c)}<div class="next"><h4>More use cases</h4>{nxt}</div></aside>
+    <aside class="side">{video(c)}{demo(c)}<div class="next"><h4>More use cases</h4>{nxt}</div></aside>
   </div>
   {cta()}
 </div></main>
