@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A sales manager&#x27;s week with Wand: briefings, team pipeline and one-on-ones | Wand</title>
+<meta name="description" content="How a sales manager uses Wand to get a morning briefing, review the team pipeline, prepare one-on-ones, turn meeting notes into actions and send the monthly forecast. The same ideas work for any manager.">
+<link rel="canonical" href="https://wandassistant.com/use-cases/management.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A sales manager&#x27;s week with Wand: briefings, team pipeline and one-on-ones | Wand">
+<meta property="og:description" content="How a sales manager uses Wand to get a morning briefing, review the team pipeline, prepare one-on-ones, turn meeting notes into actions and send the monthly forecast. The same ideas work for any manager.">
+<meta property="og:url" content="https://wandassistant.com/use-cases/management.html">
+<meta property="og:image" content="https://wandassistant.com/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<style>
+:root{color-scheme:dark;--bg:#05080f;--bg2:#0a1020;--ink:#f2f4f8;--mut:#8b93a7;--line:#1b2233;--cy:#00e5f5;--bl:#2f6bff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
+a{color:var(--cy)}
+h1,h2,h3,.logo{font-family:"Space Grotesk",Inter,sans-serif}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+nav{position:sticky;top:0;z-index:5;background:#05080fcc;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff0d}
+nav .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-size:21px;font-weight:600;letter-spacing:.06em;text-decoration:none;color:var(--ink);flex:1}
+.logo img{width:30px;height:30px;border-radius:7px}
+.links{display:flex;gap:28px;font-size:15px;font-weight:500}
+.links a{text-decoration:none;color:#c6ccd8}.links a:hover,.links a[aria-current]{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none;background:var(--cy);color:#04121a}
+.btn:hover{filter:brightness(1.1)}
+.btn.gh{background:none;border:1px solid #ffffff2e;color:#fff}
+main{padding:56px 0 96px;background:radial-gradient(ellipse 50% 30% at 10% 0%,#1a1236 0%,transparent 70%),var(--bg)}
+.crumbs{font-size:14px;color:var(--mut);margin-bottom:20px}.crumbs a{color:var(--mut)}
+.eyebrow{color:var(--cy);font-weight:600;font-size:14px;margin-bottom:10px;letter-spacing:.02em}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.05;font-weight:600;letter-spacing:-.01em;margin:0 0 18px;max-width:900px}
+.lead{font-size:clamp(18px,1.8vw,21px);color:var(--mut);max-width:760px;margin:0 0 40px;line-height:1.5}
+.art{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:56px;align-items:start}
+.body{max-width:720px}
+.body h2{font-size:clamp(26px,3vw,32px);line-height:1.15;margin:52px 0 14px;font-weight:600}
+.body h3{font-size:21px;margin:34px 0 8px;font-weight:600}
+.body p,.body li{color:#c9cfdb}
+.body ul,.body ol{padding-left:22px}.body li{margin:6px 0}
+.body strong{color:var(--ink)}
+.say{background:#0f1a2e;border:1px solid #1f2c47;border-left:3px solid var(--cy);border-radius:10px;padding:12px 16px;margin:14px 0 18px;color:var(--ink);font-size:16px}
+.say::before{content:"Try saying";display:block;color:var(--cy);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.callout{background:#0d1424;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:22px 0;color:#c9cfdb;font-size:16px}
+.callout b{color:var(--ink)}
+.plan{display:inline-block;font-size:12px;font-weight:600;color:#04121a;background:var(--cy);border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:2px;line-height:1.6}
+aside.side{position:sticky;top:88px}
+.win{background:#0b111e;border:1px solid #23304a;border-radius:14px;box-shadow:0 40px 80px -30px #2f6bff55;overflow:hidden}
+.wtop{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #1c2538;font-size:13px;color:var(--mut)}
+.wtop .t{flex:1;text-align:center}
+.model{border:1px solid #2a3550;border-radius:6px;padding:3px 10px;color:#cfd6e4}
+.wbody{padding:18px;display:flex;flex-direction:column;gap:12px;font-size:14px;line-height:1.5}
+.msg{align-self:flex-end;background:#16213a;padding:10px 14px;border-radius:12px 12px 2px 12px;max-width:90%}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.steps li{display:flex;gap:10px;align-items:flex-start;color:#c6ccd8}
+.steps b{flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:#00e5f51f;color:var(--cy);font-size:11px;margin-top:1px}
+.steps li.done b{background:var(--cy);color:#04121a}
+.ans{background:#0f1a2e;border:1px solid #1f2c47;border-radius:12px;padding:10px 12px}
+.note{font-size:13px;color:#5f6880;margin:10px 2px 0}
+.next{margin-top:28px;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.next h4{margin:0 0 8px;font:600 14px Inter;color:var(--mut)}
+.next.bottom{display:none}
+.next a{display:block;text-decoration:none;padding:4px 0;color:#c6ccd8}.next a:hover{color:var(--cy)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink);background:#0b111e;border:1px solid var(--line);border-radius:14px;padding:26px 24px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:#00e5f566;transform:translateY(-2px)}
+.card .ico{font-size:28px}
+.card h2{font-size:23px;margin:0;font-weight:600}
+.card p{margin:0;color:var(--mut);font-size:16px}
+.card .q{font-size:14px;color:#c6ccd8;background:#0f1a2e;border-radius:8px;padding:8px 10px;margin-top:auto}
+.card .go{color:var(--cy);font-weight:600;font-size:15px}
+.cta-band{margin-top:64px;border:1px solid var(--line);border-radius:16px;padding:36px;text-align:center;background:radial-gradient(ellipse 60% 100% at 50% 100%,#0d2a6b 0%,transparent 70%)}
+.cta-band h2{margin:0 0 10px;font-size:30px}
+.cta-band p{color:var(--mut);margin:0 0 22px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#5f6880;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#8b93a7}
+@media(max-width:980px){.art{grid-template-columns:1fr}aside.side{position:static;order:-1;max-width:520px}aside.side .next{display:none}.next.bottom{display:block;margin-top:40px}}
+@media(max-width:760px){.links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="/" aria-label="Wand home"><img src="/logo.svg" alt="" width="30" height="30">wand</a>
+  <div class="links"><a href="/#features">Features</a><a href="/use-cases/" aria-current="page">Use cases</a><a href="/#vision">Vision</a></div>
+  <a class="btn" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download</a>
+</div></nav>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A sales manager's week with Wand: briefings, team pipeline and one-on-ones", "description": "How a sales manager uses Wand to get a morning briefing, review the team pipeline, prepare one-on-ones, turn meeting notes into actions and send the monthly forecast. The same ideas work for any manager.", "datePublished": "2026-12-21", "author": {"@type": "Organization", "name": "Wand"}, "publisher": {"@type": "Organization", "name": "Wand", "logo": {"@type": "ImageObject", "url": "https://wandassistant.com/logo.png"}}, "mainEntityOfPage": "https://wandassistant.com/use-cases/management.html"}</script>
+<main><div class="wrap">
+  <div class="crumbs"><a href="/use-cases/">Use cases</a> › Management</div>
+  <div class="eyebrow">🧭 MANAGEMENT</div>
+  <h1>A sales manager&#x27;s week with Wand: briefings, team pipeline and one-on-ones</h1>
+  <p class="lead">Take a sales manager with six reps. Their days go on collecting numbers, chasing updates and writing reports. Here&#x27;s how Wand handles the collecting, so the manager can coach and close.</p>
+  <div class="art">
+    <article class="body">
+<p>Picture a sales manager at a flooring distributor with six reps, a team pipeline in Google Sheets, a weekly team meeting, one-on-ones and a monthly forecast for the owner. Selling and coaching are the job. Collecting the numbers for them is the chore, and it's the chore Wand is good at. The same approach works for any manager. Swap "deals" for "projects" or "tickets".</p>
+
+<h2>Monday, 7:30am: the briefing is already there</h2>
+<p>Set it up once as an <strong>Automation</strong> <span class="plan">Full plan</span>:</p>
+<div class="say">Every weekday at 7:30am, brief me: yesterday's sales by rep from the Sales sheet, deals with no activity in 7 days, and today's meetings. Keep it under 10 lines.</div>
+<p>With Telegram connected <span class="plan">Full plan</span>, it arrives on your phone. Reply "draft a nudge to Jordan about his three stalled deals" and Wand starts on it at your desk.</p>
+
+<h2>Monday, 9am: pipeline review in minutes</h2>
+<div class="say">Review the team Pipeline sheet: total by stage and by rep, deals that slipped their close date, and anything over $10k with no next step. Put it in a new tab called Review.</div>
+<p>Wand writes the totals as formulas in the sheet, so you can click any number and see where it came from.</p>
+
+<h2>Tuesday: prepared for every one-on-one</h2>
+<div class="say">Prepare my one-on-one with Maya: her results this month against target, her open deals by stage, what we agreed last time (from my 1:1 Notes doc), and two coaching points.</div>
+
+<h2>Wednesday: team meeting to action list</h2>
+<p>Paste your rough notes or the meeting transcript.</p>
+<div class="say">From these notes, list every action with an owner and due date, add them to the Team Tasks sheet, and draft a short recap for the team.</div>
+
+<h2>Friday: nobody's commitments slip</h2>
+<div class="say">Every Friday at 3pm, list each rep's tasks that are overdue or due next week, and draft a friendly reminder for each person.</div>
+
+<h2>Month-end: the forecast</h2>
+<div class="say">Make a 1-page forecast for the owner: this month's sales vs target, next month's weighted pipeline by rep (using the probabilities in the Stage tab), top 3 deals to watch, and risks. Also make a 4-slide version.</div>
+<p>Wand builds it in Word and PowerPoint on your PC, or in Google Docs and Slides <span class="plan">Full plan</span>.</p>
+<div class="callout"><b>Check before it goes up the chain.</b> Wand's maths is in the spreadsheet where you can check it, but the forecast has your name on it. Read it, adjust the judgement calls, then send.</div>
+
+<h2>Delegate with confidence</h2>
+<ul>
+<li><strong>Choose how independent Wand is:</strong> ask every step, ask before changes, or Full auto <span class="plan">Full plan</span>.</li>
+<li><strong>Approve from anywhere:</strong> when Wand needs your OK while you're with a customer, Telegram <span class="plan">Full plan</span> shows Allow and Deny buttons.</li>
+<li><strong>A log of every run:</strong> each automation keeps its history, so you can check its work.</li>
+</ul>
+
+<h2>Where to start</h2>
+<p>Set up the morning briefing today. It only reads, so there's no risk, and within a week you'll know how much of your Monday you've got back.</p>
+<div class="next bottom"><h4>More use cases</h4><a href="/use-cases/sales.html">📈 Sales</a><a href="/use-cases/finance.html">💰 Finance</a><a href="/use-cases/operations.html">⚙️ Operations</a><a href="/use-cases/marketing.html">📣 Marketing</a><a href="/use-cases/hr.html">🧑‍💼 HR &amp; recruiting</a><a href="/use-cases/customer-support.html">💬 Customer support</a><a href="/use-cases/property-management.html">🏢 Property management</a></div></article>
+    <aside class="side"><div class="win" role="img" aria-label="Wand app window. The user asks: Give me my morning briefing: team sales yesterday, deals at risk, and today&#x27;s meetings. Wand shows its steps and replies.">
+  <div class="wtop"><span>●●●</span><span class="t">Wand</span><span class="model">Claude</span></div>
+  <div class="wbody">
+    <div class="msg">Give me my morning briefing: team sales yesterday, deals at risk, and today&#x27;s meetings.</div>
+    <ul class="steps"><li class="done"><b>✓</b>Totalled yesterday&#x27;s orders by rep from the Sales sheet</li><li class="done"><b>✓</b>Found deals with no activity in 7+ days</li><li class="done"><b>✓</b>Read today&#x27;s calendar</li></ul>
+    <div class="ans">Team sold $18,240 yesterday (Maya led with $5,100). 4 deals look at risk, 3 of them Jordan&#x27;s. You have the regional call at 10 and two one-on-ones this afternoon.</div>
+  </div>
+</div>
+<p class="note">Illustration of the app. The example task and names are made up.</p><div class="next"><h4>More use cases</h4><a href="/use-cases/sales.html">📈 Sales</a><a href="/use-cases/finance.html">💰 Finance</a><a href="/use-cases/operations.html">⚙️ Operations</a><a href="/use-cases/marketing.html">📣 Marketing</a><a href="/use-cases/hr.html">🧑‍💼 HR &amp; recruiting</a><a href="/use-cases/customer-support.html">💬 Customer support</a><a href="/use-cases/property-management.html">🏢 Property management</a></div></aside>
+  </div>
+  <div class="cta-band">
+  <h2>Try it on your own work</h2>
+  <p>Free to download for Windows 10 and 11. Every paid feature is open for the first 7 days.</p>
+  <a class="btn" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download Wand</a>
+</div>
+</div></main>
+<footer><div class="wrap"><span>© 2026 Wand</span><span><a href="/">Home</a> · <a href="/use-cases/">Use cases</a> · <a href="https://wandassistant.com/privacy.html">Privacy Policy</a> · <a href="https://wandassistant.com/terms.html">Terms of Use</a></span></div></footer>
+</body>
+</html>

@@ -71,6 +71,18 @@ h2{font-size:clamp(34px,4.6vw,52px);line-height:1.05;font-weight:600;margin:0 0 
 .checks{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px}
 .checks li{padding-left:28px;position:relative;color:#c6ccd8}
 .checks li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:8px;border-left:2px solid var(--cy);border-bottom:2px solid var(--cy);transform:rotate(-45deg)}
+/* use cases */
+#use-cases .uc{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:start}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tabs button{font:500 15px Inter,sans-serif;color:#c6ccd8;background:#0b111e;border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;min-height:40px}
+.tabs button:hover{border-color:#00e5f566;color:#fff}
+.tabs button[aria-selected=true]{background:#00e5f51a;border-color:var(--cy);color:var(--cy)}
+.uc-card h3{font-size:26px;margin:0 0 10px;font-weight:600}
+.uc-card p{color:var(--mut);margin:0 0 18px}
+.uc-card a{color:var(--cy);font-weight:600;text-decoration:none}.uc-card a:hover{text-decoration:underline}
+.all{display:inline-block;margin-top:28px;color:#c6ccd8}
+#uc-win .wbody{min-height:330px}
+@media(max-width:760px){#use-cases .uc{grid-template-columns:1fr}}
 /* vision */
 .vision{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px}
 .vision h3{font-size:24px;margin:0 0 10px;font-weight:600}
@@ -89,7 +101,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#top" aria-label="Wand home"><img src="logo.svg" alt="" width="30" height="30">wand</a>
-  <div class="links"><a href="#features">Features</a><a href="#vision">Vision</a><a href="#download">Download</a></div>
+  <div class="links"><a href="#features">Features</a><a href="#use-cases">Use cases</a><a href="#vision">Vision</a><a href="#download">Download</a></div>
   <div class="right"><a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>Download</span></a></div>
 </div></nav>
 
@@ -140,6 +152,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </div>
 </div></section>
 
+<section class="band" id="use-cases"><div class="wrap">
+  <div class="eyebrow">Use cases</div>
+  <h2>Built for the work you actually do.</h2>
+  <p class="sub">Pick your field to see what you'd ask Wand, and what it does next.</p>
+  <div class="tabs" role="tablist" aria-label="Use cases" id="uc-tabs"></div>
+  <div class="uc">
+    <div class="uc-card" id="uc-card" role="tabpanel"></div>
+    <div>
+      <div class="win" id="uc-win" role="img" aria-label=""></div>
+      <p class="note">Illustration of the app. The example tasks and names are made up.</p>
+    </div>
+  </div>
+  <a class="all" href="/use-cases/">See all use-case guides →</a>
+</div></section>
+
 <section class="band" id="vision"><div class="wrap">
   <div class="eyebrow">Vision</div>
   <h2>Your computer should work for you.</h2>
@@ -156,7 +183,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <p class="req">Windows 10 or 11 · Mac and Linux coming later</p>
 </div></section>
 
-<footer><div class="wrap"><span>© <span id="yr"></span> Wand</span><span><a href="#features">Features</a> · <a href="#vision">Vision</a> · <a href="#download">Download</a> · <a href="https://wandassistant.com/privacy.html">Privacy Policy</a> · <a href="https://wandassistant.com/terms.html">Terms of Use</a></span></div></footer>
+<footer><div class="wrap"><span>© <span id="yr"></span> Wand</span><span><a href="#features">Features</a> · <a href="/use-cases/">Use cases</a> · <a href="#vision">Vision</a> · <a href="#download">Download</a> · <a href="https://wandassistant.com/privacy.html">Privacy Policy</a> · <a href="https://wandassistant.com/terms.html">Terms of Use</a></span></div></footer>
 
 <script>
 {
@@ -183,6 +210,19 @@ const V=[
  ["You","You stay in charge","Wand shows every step and asks before it sends, buys or deletes."]
 ];
 document.getElementById("vis").innerHTML=V.map(([n,t,d])=>`<div><div class="n">${n}</div><h3>${t}</h3><p>${d}</p></div>`).join("");
+const UC=[{"slug": "sales", "domain": "Sales", "icon": "📈", "ask": "Research Harbor Tile Co. before my 2pm call and draft a one-page brief.", "steps": ["Read their website, news and job posts", "Checked our sheet for past orders from them", "Wrote a one-page brief in Google Docs"], "answer": "Brief is ready: 3 locations, opening a 4th in March, last ordered oak flooring in June. Three questions to ask are at the bottom.", "blurb": "Prospect research before every call, follow-ups from rough notes, quotes from your price list, and a morning list of deals going quiet."}, {"slug": "finance", "domain": "Finance", "icon": "💰", "ask": "Match November's bank export against the ledger and show me what doesn't line up.", "model": "GPT", "steps": ["Opened bank-nov.csv and Ledger.xlsx", "Matched 212 of 219 transactions by date and amount", "Listed 7 unmatched items in a new tab"], "answer": "7 items need a look: 4 card fees missing from the ledger, 2 deposits a day off, and 1 duplicate entry on Nov 14. Details are in the 'Unmatched' tab.", "blurb": "Match the bank export to the ledger, sort expenses into categories, chase overdue invoices and build the monthly report."}, {"slug": "operations", "domain": "Operations", "icon": "⚙️", "ask": "Check the Inventory sheet and tell me what needs reordering this week.", "steps": ["Read stock levels and reorder points", "Worked out weeks of cover from the last 8 weeks of sales", "Drafted purchase orders for 5 items"], "wait": "Waiting for you to approve the POs", "answer": "5 items are below their reorder point. Oak 7\" is the urgent one, with about 6 days of stock left. Draft POs are ready to review.", "blurb": "Reorder alerts from your stock sheet, supplier price checks, tidy file names and a daily status report."}, {"slug": "marketing", "domain": "Marketing", "icon": "📣", "ask": "Check our three competitors' websites for new offers this week and summarise what changed.", "model": "Gemini", "steps": ["Visited 3 competitor sites and their blogs", "Compared with last week's notes", "Added the changes to the Competitor Watch sheet"], "answer": "Two changes: Coastline Floors launched a 15% spring promo, and Urban Plank added free in-home measuring. No change from the third.", "blurb": "Weekly competitor checks, a content calendar, first drafts in your voice and campaign reports from CSV exports."}, {"slug": "hr", "domain": "HR & recruiting", "icon": "🧑‍💼", "ask": "Set up interviews with the 4 shortlisted candidates next week, avoiding my busy times.", "steps": ["Checked your calendar for next week", "Found 6 open 45-minute slots", "Drafted invites for each candidate"], "wait": "Waiting for you to approve the invites", "answer": "4 interviews are planned for Tue–Thu. Each invite has the video link and the job description. Shall I add them to your calendar and send them?", "blurb": "Organised applications, interview scheduling, onboarding plans and trackers that stay current, while people make the decisions."}, {"slug": "customer-support", "domain": "Customer support", "icon": "💬", "ask": "Draft a reply to this customer asking whether vinyl plank works in a bathroom.", "steps": ["Searched your Product Guide and FAQ", "Found the moisture rating and install notes", "Drafted a reply in your usual tone"], "answer": "Draft ready. It confirms the waterproof rating, recommends sealing the edges, and links the install guide. Want me to make it shorter?", "blurb": "Replies drafted from your own help docs, order lookups, FAQ updates and a weekly report of what customers ask."}, {"slug": "management", "domain": "Management", "icon": "🧭", "ask": "Give me my morning briefing: team sales yesterday, deals at risk, and today's meetings.", "steps": ["Totalled yesterday's orders by rep from the Sales sheet", "Found deals with no activity in 7+ days", "Read today's calendar"], "answer": "Team sold $18,240 yesterday (Maya led with $5,100). 4 deals look at risk, 3 of them Jordan's. You have the regional call at 10 and two one-on-ones this afternoon.", "blurb": "A sales manager's week: the morning briefing, the team pipeline review, one-on-one prep and the monthly forecast."}, {"slug": "property-management", "domain": "Property management", "icon": "🏢", "ask": "Who's late on rent this month, and which leases end in the next 90 days?", "steps": ["Checked the Rent Roll sheet against this month's payments", "Found 4 units with an unpaid balance", "Listed 6 leases ending before March 31"], "answer": "4 units are late, totalling $5,350 (Unit 12B is the largest at $1,900). 6 leases end within 90 days. I've drafted renewal letters for the 4 tenants you marked as 'renew'.", "blurb": "Late-rent lists on the 5th, repair requests sorted by urgency, vendor visits, lease renewals and owner statements."}];
+const esc=t=>t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tabs=document.getElementById("uc-tabs"),card=document.getElementById("uc-card"),win=document.getElementById("uc-win");
+tabs.innerHTML=UC.map((u,i)=>`<button role="tab" id="uct-${i}" aria-selected="${i===0}" tabindex="${i===0?0:-1}">${u.icon} ${esc(u.domain)}</button>`).join("");
+const show=i=>{const u=UC[i];
+ [...tabs.children].forEach((b,j)=>{b.setAttribute("aria-selected",j===i);b.tabIndex=j===i?0:-1});
+ card.setAttribute("aria-labelledby","uct-"+i);
+ card.innerHTML=`<h3>${u.icon} ${esc(u.domain)}</h3><p>${esc(u.blurb)}</p><a href="/use-cases/${u.slug}.html">Read the ${esc(u.domain.toLowerCase())} guide →</a>`;
+ win.setAttribute("aria-label",`Wand app window. The user asks: ${u.ask} Wand shows its steps and replies.`);
+ win.innerHTML=`<div class="wtop"><span>●●●</span><span class="t">Wand</span><span class="model">${u.model||"Claude"}</span></div><div class="wbody"><div class="msg">${esc(u.ask)}</div><ul class="steps">${u.steps.map(s=>`<li class="done"><b>✓</b>${esc(s)}</li>`).join("")}${u.wait?`<li><b>${u.steps.length+1}</b>${esc(u.wait)}</li>`:""}</ul><div class="ans">${esc(u.answer)}</div></div>`;};
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show([...tabs.children].indexOf(b))});
+tabs.addEventListener("keydown",e=>{const n=tabs.children.length,c=[...tabs.children].findIndex(b=>b.tabIndex===0);let k=null;if(e.key==="ArrowRight")k=(c+1)%n;if(e.key==="ArrowLeft")k=(c-1+n)%n;if(k!==null){e.preventDefault();show(k);tabs.children[k].focus()}});
+show(0);
 document.getElementById("yr").textContent=new Date().getFullYear();
 }
 </script>

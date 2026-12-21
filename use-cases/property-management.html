@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wand for property managers: rent, repairs, renewals and owner reports | Wand</title>
+<meta name="description" content="How property managers use Wand to track rent, sort maintenance requests, schedule vendors, plan lease renewals, answer tenants and send monthly owner statements.">
+<link rel="canonical" href="https://wandassistant.com/use-cases/property-management.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Wand for property managers: rent, repairs, renewals and owner reports | Wand">
+<meta property="og:description" content="How property managers use Wand to track rent, sort maintenance requests, schedule vendors, plan lease renewals, answer tenants and send monthly owner statements.">
+<meta property="og:url" content="https://wandassistant.com/use-cases/property-management.html">
+<meta property="og:image" content="https://wandassistant.com/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<style>
+:root{color-scheme:dark;--bg:#05080f;--bg2:#0a1020;--ink:#f2f4f8;--mut:#8b93a7;--line:#1b2233;--cy:#00e5f5;--bl:#2f6bff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
+a{color:var(--cy)}
+h1,h2,h3,.logo{font-family:"Space Grotesk",Inter,sans-serif}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+nav{position:sticky;top:0;z-index:5;background:#05080fcc;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff0d}
+nav .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-size:21px;font-weight:600;letter-spacing:.06em;text-decoration:none;color:var(--ink);flex:1}
+.logo img{width:30px;height:30px;border-radius:7px}
+.links{display:flex;gap:28px;font-size:15px;font-weight:500}
+.links a{text-decoration:none;color:#c6ccd8}.links a:hover,.links a[aria-current]{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none;background:var(--cy);color:#04121a}
+.btn:hover{filter:brightness(1.1)}
+.btn.gh{background:none;border:1px solid #ffffff2e;color:#fff}
+main{padding:56px 0 96px;background:radial-gradient(ellipse 50% 30% at 10% 0%,#1a1236 0%,transparent 70%),var(--bg)}
+.crumbs{font-size:14px;color:var(--mut);margin-bottom:20px}.crumbs a{color:var(--mut)}
+.eyebrow{color:var(--cy);font-weight:600;font-size:14px;margin-bottom:10px;letter-spacing:.02em}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.05;font-weight:600;letter-spacing:-.01em;margin:0 0 18px;max-width:900px}
+.lead{font-size:clamp(18px,1.8vw,21px);color:var(--mut);max-width:760px;margin:0 0 40px;line-height:1.5}
+.art{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:56px;align-items:start}
+.body{max-width:720px}
+.body h2{font-size:clamp(26px,3vw,32px);line-height:1.15;margin:52px 0 14px;font-weight:600}
+.body h3{font-size:21px;margin:34px 0 8px;font-weight:600}
+.body p,.body li{color:#c9cfdb}
+.body ul,.body ol{padding-left:22px}.body li{margin:6px 0}
+.body strong{color:var(--ink)}
+.say{background:#0f1a2e;border:1px solid #1f2c47;border-left:3px solid var(--cy);border-radius:10px;padding:12px 16px;margin:14px 0 18px;color:var(--ink);font-size:16px}
+.say::before{content:"Try saying";display:block;color:var(--cy);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.callout{background:#0d1424;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:22px 0;color:#c9cfdb;font-size:16px}
+.callout b{color:var(--ink)}
+.plan{display:inline-block;font-size:12px;font-weight:600;color:#04121a;background:var(--cy);border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:2px;line-height:1.6}
+aside.side{position:sticky;top:88px}
+.win{background:#0b111e;border:1px solid #23304a;border-radius:14px;box-shadow:0 40px 80px -30px #2f6bff55;overflow:hidden}
+.wtop{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #1c2538;font-size:13px;color:var(--mut)}
+.wtop .t{flex:1;text-align:center}
+.model{border:1px solid #2a3550;border-radius:6px;padding:3px 10px;color:#cfd6e4}
+.wbody{padding:18px;display:flex;flex-direction:column;gap:12px;font-size:14px;line-height:1.5}
+.msg{align-self:flex-end;background:#16213a;padding:10px 14px;border-radius:12px 12px 2px 12px;max-width:90%}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.steps li{display:flex;gap:10px;align-items:flex-start;color:#c6ccd8}
+.steps b{flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:#00e5f51f;color:var(--cy);font-size:11px;margin-top:1px}
+.steps li.done b{background:var(--cy);color:#04121a}
+.ans{background:#0f1a2e;border:1px solid #1f2c47;border-radius:12px;padding:10px 12px}
+.note{font-size:13px;color:#5f6880;margin:10px 2px 0}
+.next{margin-top:28px;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.next h4{margin:0 0 8px;font:600 14px Inter;color:var(--mut)}
+.next.bottom{display:none}
+.next a{display:block;text-decoration:none;padding:4px 0;color:#c6ccd8}.next a:hover{color:var(--cy)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink);background:#0b111e;border:1px solid var(--line);border-radius:14px;padding:26px 24px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:#00e5f566;transform:translateY(-2px)}
+.card .ico{font-size:28px}
+.card h2{font-size:23px;margin:0;font-weight:600}
+.card p{margin:0;color:var(--mut);font-size:16px}
+.card .q{font-size:14px;color:#c6ccd8;background:#0f1a2e;border-radius:8px;padding:8px 10px;margin-top:auto}
+.card .go{color:var(--cy);font-weight:600;font-size:15px}
+.cta-band{margin-top:64px;border:1px solid var(--line);border-radius:16px;padding:36px;text-align:center;background:radial-gradient(ellipse 60% 100% at 50% 100%,#0d2a6b 0%,transparent 70%)}
+.cta-band h2{margin:0 0 10px;font-size:30px}
+.cta-band p{color:var(--mut);margin:0 0 22px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#5f6880;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#8b93a7}
+@media(max-width:980px){.art{grid-template-columns:1fr}aside.side{position:static;order:-1;max-width:520px}aside.side .next{display:none}.next.bottom{display:block;margin-top:40px}}
+@media(max-width:760px){.links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="/" aria-label="Wand home"><img src="/logo.svg" alt="" width="30" height="30">wand</a>
+  <div class="links"><a href="/#features">Features</a><a href="/use-cases/" aria-current="page">Use cases</a><a href="/#vision">Vision</a></div>
+  <a class="btn" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download</a>
+</div></nav>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Wand for property managers: rent, repairs, renewals and owner reports", "description": "How property managers use Wand to track rent, sort maintenance requests, schedule vendors, plan lease renewals, answer tenants and send monthly owner statements.", "datePublished": "2026-12-21", "author": {"@type": "Organization", "name": "Wand"}, "publisher": {"@type": "Organization", "name": "Wand", "logo": {"@type": "ImageObject", "url": "https://wandassistant.com/logo.png"}}, "mainEntityOfPage": "https://wandassistant.com/use-cases/property-management.html"}</script>
+<main><div class="wrap">
+  <div class="crumbs"><a href="/use-cases/">Use cases</a> › Property management</div>
+  <div class="eyebrow">🏢 PROPERTY MANAGEMENT</div>
+  <h1>Wand for property managers: rent, repairs, renewals and owner reports</h1>
+  <p class="lead">Take a property manager looking after 60 units for a handful of owners. Rent, repairs, renewals and reports all live in spreadsheets, inboxes and calendars. Wand pulls them together and does the routine part.</p>
+  <div class="art">
+    <article class="body">
+<p>Picture a property manager with 60 units across eight buildings and five owners. The rent roll is a spreadsheet, repair requests arrive by email and text, vendors are booked by phone, and every owner expects a clean statement each month. None of it is complicated, and all of it needs doing on time, every time. That's a good job for an assistant.</p>
+
+<h2>1. Know who's late, on the 5th of every month</h2>
+<div class="say">On the 5th of every month at 9am, compare the Rent Roll sheet with this month's payments and list every unit with an unpaid balance: tenant, amount and days late. Draft a polite reminder for each.</div>
+<p>That's an <strong>Automation</strong> <span class="plan">Full plan</span>. You review the reminders, and nothing is sent until you say so.</p>
+<div class="callout"><b>Formal notices are different.</b> Wand can draft a friendly reminder. Legal notices, like pay-or-quit notices and late fees, must follow your local landlord-tenant law, so use your approved forms and have them checked.</div>
+
+<h2>2. Sort maintenance requests</h2>
+<p>Paste in the requests from email or texts, or have them sent to Wand on Telegram <span class="plan">Full plan</span>, and Wand logs each one.</p>
+<div class="say">Add these repair requests to the Maintenance sheet with unit, problem, urgency (emergency, soon or routine) and a suggested vendor from my Vendors tab. Flag anything involving water, gas, heat or electrical as urgent.</div>
+
+<h2>3. Schedule vendors and inspections</h2>
+<p>With Google Calendar connected <span class="plan">Full plan</span>, Wand can find time, put the visit on the calendar, and draft the notice to the tenant.</p>
+<div class="say">Book the plumber for Unit 4A's leak tomorrow morning if I'm free, add it to my calendar, and draft an entry notice for the tenant.</div>
+
+<h2>4. Plan lease renewals early</h2>
+<div class="say">List every lease ending in the next 90 days from the Leases sheet, with current rent and the suggested new rent at 3%. Draft a renewal offer letter for each one, using my Renewal template.</div>
+<p>Save your renewal letter as a <strong>Skill</strong> and every letter comes out in the same format, with the right terms.</p>
+
+<h2>5. Answer tenant questions from your own documents</h2>
+<div class="say">Using only the House Rules doc for Maple Court, draft a reply to this tenant asking about parking for guests. If the doc doesn't say, tell me instead of guessing.</div>
+
+<h2>6. Owner statements without the late night</h2>
+<div class="say">Make November statements for each owner: rent collected, expenses from the Maintenance sheet, management fee at 8%, and net payout. One PDF per owner, plus a summary sheet.</div>
+<p>Wand builds them in Excel and Word on your PC, or in Google Sheets and Docs <span class="plan">Full plan</span>, and saves them in <strong>Space</strong> so you can find them next month.</p>
+
+<h2>Fair and careful</h2>
+<ul>
+<li><strong>Screening and listings:</strong> fair housing rules apply. Have Wand check listings for wording that could discriminate, and make tenant decisions yourself against your written criteria.</li>
+<li><strong>Tenant data is personal data.</strong> Your files stay on your PC. The text Wand reads to do a task goes to the AI company you picked, under their terms. See our <a href="/privacy.html">Privacy Policy</a>.</li>
+<li><strong>Money moves need you.</strong> Keep Wand on <em>Ask before changes</em> for anything that sends, pays or signs.</li>
+</ul>
+
+<h2>Where to start</h2>
+<p>Run the late-rent check on last month. You already know the answer, so you'll see straight away whether Wand got it right, and next month it can run on its own.</p>
+<div class="next bottom"><h4>More use cases</h4><a href="/use-cases/sales.html">📈 Sales</a><a href="/use-cases/finance.html">💰 Finance</a><a href="/use-cases/operations.html">⚙️ Operations</a><a href="/use-cases/marketing.html">📣 Marketing</a><a href="/use-cases/hr.html">🧑‍💼 HR &amp; recruiting</a><a href="/use-cases/customer-support.html">💬 Customer support</a><a href="/use-cases/management.html">🧭 Management</a></div></article>
+    <aside class="side"><div class="win" role="img" aria-label="Wand app window. The user asks: Who&#x27;s late on rent this month, and which leases end in the next 90 days? Wand shows its steps and replies.">
+  <div class="wtop"><span>●●●</span><span class="t">Wand</span><span class="model">Claude</span></div>
+  <div class="wbody">
+    <div class="msg">Who&#x27;s late on rent this month, and which leases end in the next 90 days?</div>
+    <ul class="steps"><li class="done"><b>✓</b>Checked the Rent Roll sheet against this month&#x27;s payments</li><li class="done"><b>✓</b>Found 4 units with an unpaid balance</li><li class="done"><b>✓</b>Listed 6 leases ending before March 31</li></ul>
+    <div class="ans">4 units are late, totalling $5,350 (Unit 12B is the largest at $1,900). 6 leases end within 90 days. I&#x27;ve drafted renewal letters for the 4 tenants you marked as &#x27;renew&#x27;.</div>
+  </div>
+</div>
+<p class="note">Illustration of the app. The example task and names are made up.</p><div class="next"><h4>More use cases</h4><a href="/use-cases/sales.html">📈 Sales</a><a href="/use-cases/finance.html">💰 Finance</a><a href="/use-cases/operations.html">⚙️ Operations</a><a href="/use-cases/marketing.html">📣 Marketing</a><a href="/use-cases/hr.html">🧑‍💼 HR &amp; recruiting</a><a href="/use-cases/customer-support.html">💬 Customer support</a><a href="/use-cases/management.html">🧭 Management</a></div></aside>
+  </div>
+  <div class="cta-band">
+  <h2>Try it on your own work</h2>
+  <p>Free to download for Windows 10 and 11. Every paid feature is open for the first 7 days.</p>
+  <a class="btn" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download Wand</a>
+</div>
+</div></main>
+<footer><div class="wrap"><span>© 2026 Wand</span><span><a href="/">Home</a> · <a href="/use-cases/">Use cases</a> · <a href="https://wandassistant.com/privacy.html">Privacy Policy</a> · <a href="https://wandassistant.com/terms.html">Terms of Use</a></span></div></footer>
+</body>
+</html>
