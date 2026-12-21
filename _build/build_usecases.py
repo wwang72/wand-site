@@ -162,7 +162,7 @@ def article(c, others):
   <p class="lead">{html.escape(c['lead'])}</p>
   <div class="art">
     <article class="body">{c['body']}<div class="next bottom"><h4>More use cases</h4>{nxt}</div></article>
-    <aside class="side">{video(c)}{demo(c)}<div class="next"><h4>More use cases</h4>{nxt}</div></aside>
+    <aside class="side">{demo(c)}<div class="next"><h4>More use cases</h4>{nxt}</div></aside>
   </div>
   {cta()}
 </div></main>
