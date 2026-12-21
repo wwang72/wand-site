@@ -34,15 +34,21 @@ nav .wrap{display:flex;align-items:center;gap:24px;height:64px}
 .hero{position:relative;min-height:calc(100vh - 64px);display:grid;place-items:center;text-align:center;padding:80px 0 100px;overflow:hidden;
  background:radial-gradient(ellipse 50% 45% at 10% 0%,#1a1236 0%,transparent 70%),radial-gradient(ellipse 45% 50% at 95% 90%,#0d2a6b 0%,transparent 70%),var(--bg)}
 .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 40%,transparent 100%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,4vw,64px);align-items:center;text-align:left}
-.hero-demo{margin:0;border-radius:16px;overflow:hidden;border:1px solid #23304a;box-shadow:0 40px 120px -40px #2f6bffcc,0 0 0 1px #00e5f522;background:#05080f}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(300px,.55fr) minmax(0,1.45fr);gap:clamp(28px,3vw,56px);align-items:center;text-align:left;max-width:1680px}
+.hero-demo{position:relative;cursor:zoom-in;margin:0;border-radius:16px;overflow:hidden;border:1px solid #23304a;box-shadow:0 40px 120px -40px #2f6bffcc,0 0 0 1px #00e5f522;background:#05080f}
 .hero-demo video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.hero-demo .zoom{position:absolute;right:14px;bottom:14px;display:flex;align-items:center;gap:8px;background:#05080fcc;border:1px solid #2a3550;color:#f2f4f8;font:600 14px Inter,sans-serif;padding:8px 14px;border-radius:999px;backdrop-filter:blur(6px);transition:background .15s}
+.hero-demo:hover .zoom{background:var(--cy);color:#04121a;border-color:var(--cy)}
+.lightbox{position:fixed;inset:0;z-index:100;background:#02040acc;backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:2vh 2vw;cursor:zoom-out}
+.lightbox.on{display:flex}
+.lightbox video{width:min(96vw,calc(94vh*16/9));height:auto;border-radius:12px;box-shadow:0 40px 120px -20px #000;cursor:default}
+.lightbox .close{position:absolute;top:16px;right:20px;font:600 30px Inter,sans-serif;color:#fff;background:none;border:0;cursor:pointer;line-height:1}
 .hero .lead{margin:0 0 36px}
 .hero .cta{justify-content:flex-start}
-@media(max-width:1000px){.hero .wrap{grid-template-columns:1fr;text-align:center}.hero .lead{margin:0 auto 32px}.hero .cta{justify-content:center}}
+@media(max-width:1100px){.hero .wrap{grid-template-columns:1fr;text-align:center}.hero .lead{margin:0 auto 32px}.hero .cta{justify-content:center}}
 .tag{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;border:1px solid #00e5f555;border-radius:999px;background:#00e5f50f;color:var(--cy);font-size:13px;font-weight:600;letter-spacing:.06em}
 .tag i{width:6px;height:6px;border-radius:50%;background:var(--cy)}
-.hero h1{font-size:clamp(48px,4.7vw,84px);line-height:1.02;font-weight:600;letter-spacing:-.02em;margin:28px 0 24px}
+.hero h1{font-size:clamp(44px,3.9vw,76px);line-height:1.02;font-weight:600;letter-spacing:-.02em;margin:28px 0 24px}
 .grad{background:linear-gradient(90deg,var(--cy),var(--bl));-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block;padding-bottom:.12em;margin-bottom:-.12em}
 .lead{font-size:clamp(17px,1.8vw,20px);color:var(--mut);max-width:640px;margin:0 auto 40px;line-height:1.45}
 .cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
@@ -141,10 +147,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <a class="btn gh" href="#use-cases">See use cases<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
   </div>
   </div>
-  <figure class="hero-demo">
+  <figure class="hero-demo" tabindex="0" role="button" aria-label="Enlarge the demo video">
     <video src="media/wand-demo-cua.mp4" poster="media/wand-demo-cua.jpg" autoplay muted loop playsinline preload="auto" width="1280" height="720" aria-label="Demo: Wand answers client emails in a mail app using a vacancy spreadsheet, asks before sending, leaves a rent negotiation for the owner, then sends personal follow-up messages to interested flooring buyers in a social media inbox"></video>
+    <span class="zoom" aria-hidden="true">⤢ Click to enlarge</span>
   </figure>
 </div></header>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Wand demo, enlarged">
+  <button class="close" aria-label="Close">×</button>
+  <video src="media/wand-demo-cua.mp4" muted loop playsinline controls preload="none"></video>
+</div>
 
 <section class="band" id="features"><div class="wrap">
   <div class="eyebrow">Features</div>
@@ -318,6 +329,18 @@ tabs.addEventListener("keydown",e=>{const n=tabs.children.length,c=[...tabs.chil
 show(0);
 document.getElementById("yr").textContent=new Date().getFullYear();
 }
+</script>
+<script>
+// Click the demo to watch it nearly full screen.
+(function(){
+  var fig=document.querySelector(".hero-demo"),box=document.getElementById("lightbox"),big=box.querySelector("video"),small=fig.querySelector("video");
+  function open(){var t=small.currentTime;box.classList.add("on");small.pause();if(big.readyState>0){big.currentTime=t;}else{big.addEventListener("loadedmetadata",function(){big.currentTime=t;},{once:true});big.load();}big.play().catch(function(){});}
+  function close(){box.classList.remove("on");big.pause();small.play().catch(function(){});fig.focus();}
+  fig.addEventListener("click",open);
+  fig.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();open();}});
+  box.addEventListener("click",function(e){if(e.target!==big)close();});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&box.classList.contains("on"))close();});
+})();
 </script>
 </body>
 </html>
