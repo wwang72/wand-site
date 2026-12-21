@@ -126,6 +126,7 @@ h2{font-size:clamp(34px,4.6vw,52px);line-height:1.05;font-weight:600;margin:0 0 
 .req{color:#5f6880;font-size:14px;margin-top:20px}
 footer{border-top:1px solid var(--line);padding:28px 0;color:#5f6880;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.right .btn{white-space:nowrap}@media(max-width:1100px){.fw{display:none}}
 @media(max-width:760px){.links{display:none}.demo{grid-template-columns:1fr}.right .btn span{display:none}.hero{min-height:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -134,7 +135,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <nav><div class="wrap">
   <a class="logo" href="#top" aria-label="Wand home"><img src="logo.svg" alt="" width="30" height="30">wand</a>
   <div class="links"><a href="#features">Features</a><a href="#use-cases">Use cases</a><a href="#pricing">Pricing</a><a href="#download">Download</a></div>
-  <div class="right"><a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg><span>Download</span></a></div>
+  <div class="right"><a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2.4 6.7 1.6V7.6H1zM7.6 1.5 15 .5V7.6H7.6zM1 8.4H6.7v6L1 13.6zM7.6 8.4H15v7.1l-7.4-1z"/></svg><span>Download<span class="fw"> for Windows</span></span></a></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
@@ -143,7 +144,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <h1>One agent.<br><span class="grad">Everything</span><br>done.</h1>
   <p class="lead">Wand is the AI agent that browses the web, writes documents, manages your calendar, sends emails, runs code, and controls your desktop — all from a single command.</p>
   <div class="cta">
-    <a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg>Download Wand</a>
+    <a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2.4 6.7 1.6V7.6H1zM7.6 1.5 15 .5V7.6H7.6zM1 8.4H6.7v6L1 13.6zM7.6 8.4H15v7.1l-7.4-1z"/></svg>Download for Windows</a>
     <a class="btn gh" href="#use-cases">See use cases<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
   </div>
   </div>
@@ -223,7 +224,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <li>Wand asks before every step</li>
         <li>One AI company</li>
       </ul>
-      <a class="btn gh" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download free</a>
+      <a class="btn gh" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download for Windows</a>
     </div>
     <div class="plan pop">
       <span class="badge">RECOMMENDED</span>
@@ -238,7 +239,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <li>Claude, GPT and Gemini</li>
         <li>Asks only before changes</li>
       </ul>
-      <a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Start 7-day trial</a>
+      <a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download for Windows</a>
     </div>
     <div class="plan">
       <h3>Full</h3>
@@ -251,7 +252,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <li>Google Docs, Sheets, Slides and Calendar</li>
         <li>Use Wand from Telegram on your phone</li>
       </ul>
-      <a class="btn gh" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Start 7-day trial</a>
+      <a class="btn gh" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download for Windows</a>
     </div>
   </div>
   <p class="trial">Download Wand, and the <b>7-day trial of everything</b> starts the first time you use it. Upgrade inside the app when you're ready.</p>
@@ -282,7 +283,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <h2>Get Wand</h2>
   <p class="sub">Free to download. Set up in a few minutes with a step-by-step guide.</p>
   <div class="cta">
-    <a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg>Download for Windows</a>
+    <a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2.4 6.7 1.6V7.6H1zM7.6 1.5 15 .5V7.6H7.6zM1 8.4H6.7v6L1 13.6zM7.6 8.4H15v7.1l-7.4-1z"/></svg>Download for Windows</a>
   </div>
   <p class="req">Windows 10 or 11 · Mac and Linux coming later</p>
 </div></section>

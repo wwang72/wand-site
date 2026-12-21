@@ -104,7 +104,7 @@ def head(title, desc, path):
 <nav><div class="wrap">
   <a class="logo" href="/" aria-label="Wand home"><img src="/logo.svg" alt="" width="30" height="30">wand</a>
   <div class="links"><a href="/#features">Features</a><a href="/use-cases/" aria-current="page">Use cases</a><a href="/#vision">Vision</a></div>
-  <a class="btn" href="{DL}">Download</a>
+  <a class="btn" href="{DL}">Download for Windows</a>
 </div></nav>
 """
 
@@ -144,7 +144,7 @@ def cta():
     return f"""<div class="cta-band">
   <h2>Try it on your own work</h2>
   <p>Free to download for Windows 10 and 11. Every paid feature is open for the first 7 days.</p>
-  <a class="btn" href="{DL}">Download Wand</a>
+  <a class="btn" href="{DL}">Download for Windows</a>
 </div>"""
 
 def article(c, others):
