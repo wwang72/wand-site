@@ -95,18 +95,18 @@ h2{font-size:clamp(34px,4.6vw,52px);line-height:1.05;font-weight:600;margin:0 0 
 #uc-win .wbody{min-height:330px}
 @media(max-width:760px){#use-cases .uc{grid-template-columns:1fr}}
 /* pricing */
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:stretch}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;align-items:stretch}
 .plan{background:#0b111e;border:1px solid var(--line);border-radius:16px;padding:30px 28px;display:flex;flex-direction:column;gap:14px;position:relative}
 .plan.pop{border-color:var(--cy);box-shadow:0 30px 80px -40px #00e5f5aa}
 .plan .badge{position:absolute;top:-13px;left:28px;background:var(--cy);color:#04121a;font-size:12px;font-weight:700;letter-spacing:.04em;padding:4px 10px;border-radius:999px}
 .plan h3{font-size:24px;margin:0;font-weight:600}
 .plan .price{font-family:"Space Grotesk";font-size:46px;font-weight:600;line-height:1}
 .plan .price small{font-size:16px;color:var(--mut);font-weight:500;font-family:Inter}
-.plan .yr{color:var(--mut);font-size:14px;margin-top:-6px}
+.plan .ai{color:var(--cy);font-weight:600;font-size:15px;background:#00e5f514;border:1px solid #00e5f533;border-radius:10px;padding:8px 12px}
 .plan ul{list-style:none;padding:0;margin:4px 0 0;display:grid;gap:10px;flex:1;align-content:start}
 .plan li{padding-left:26px;position:relative;color:#c6ccd8;font-size:15px}
 .plan li::before{content:"";position:absolute;left:2px;top:8px;width:12px;height:7px;border-left:2px solid var(--cy);border-bottom:2px solid var(--cy);transform:rotate(-45deg)}
-.plan .btn{margin-top:8px}
+.plan .btn{margin-top:8px;white-space:nowrap;padding:0 12px}
 .trial{margin-top:28px;text-align:center;color:#c6ccd8}
 .trial b{color:var(--cy)}
 .faq{max-width:820px;margin:0 auto}
@@ -173,7 +173,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <p class="sub" style="margin-bottom:0">Wand plans the steps, shows you what it's doing, and asks before anything you'd want to check.</p>
     <ul class="checks">
       <li>Chat window as simple as ChatGPT</li>
-      <li>Choose Claude, GPT or Gemini from one menu</li>
+      <li>AI built in: no API key to set up</li>
       <li>Guided setup, no technical words</li>
     </ul>
   </div>
@@ -213,60 +213,67 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section class="band" id="pricing"><div class="wrap">
   <div class="eyebrow">Pricing</div>
-  <h2>Start free. Upgrade when it earns it.</h2>
-  <p class="sub">Every paid feature is free for your first 7 days. No card needed to try.</p>
+  <h2>Every feature, on every plan.</h2>
+  <p class="sub">AI is included, so there's no API key to set up. Plans differ only in how much AI you get each month.</p>
   <div class="plans">
     <div class="plan">
       <h3>Free</h3>
       <div class="price">$0</div>
-      <div class="yr">Forever</div>
+      <div class="ai">About 350K AI tokens a month</div>
       <ul>
-        <li>Chat, commands and files</li>
-        <li>Wand asks before every step</li>
-        <li>One AI company</li>
+        <li>Every Wand feature</li>
+        <li>Claude Haiku built in</li>
+        <li>No API key, no card</li>
       </ul>
       <a class="btn gh" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download for Windows</a>
     </div>
     <div class="plan pop">
-      <span class="badge">RECOMMENDED</span>
+      <span class="badge">MOST POPULAR</span>
       <h3>Base</h3>
-      <div class="price">$6<small> / month</small></div>
-      <div class="yr">or $50 a year (save 30%)</div>
+      <div class="price">$10<small> / month</small></div>
+      <div class="ai">About 35M AI tokens a month</div>
       <ul>
-        <li>Everything in Free</li>
-        <li>Controls apps on your screen</li>
-        <li>Memory and your own skills</li>
-        <li>8 ready-made job skills: sales, finance, property and more</li>
-        <li>Claude, GPT and Gemini</li>
-        <li>Asks only before changes</li>
+        <li>Every Wand feature</li>
+        <li>Claude Haiku built in</li>
+        <li>Enough for everyday use</li>
       </ul>
       <a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download for Windows</a>
     </div>
     <div class="plan">
       <h3>Full</h3>
-      <div class="price">$12<small> / month</small></div>
-      <div class="yr">or $99 a year (save 30%)</div>
+      <div class="price">$20<small> / month</small></div>
+      <div class="ai">About 70M AI tokens a month</div>
       <ul>
-        <li>Everything in Base</li>
-        <li>Full auto: works without asking</li>
-        <li>Automations that run on a schedule</li>
-        <li>Google Docs, Sheets, Slides and Calendar</li>
-        <li>Use Wand from Telegram on your phone</li>
+        <li>Every Wand feature</li>
+        <li>Claude Haiku built in</li>
+        <li>For heavy use and automations</li>
+      </ul>
+      <a class="btn gh" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download for Windows</a>
+    </div>
+    <div class="plan">
+      <h3>Bring your own AI</h3>
+      <div class="price">$6<small> / month</small></div>
+      <div class="ai">Use your own API key</div>
+      <ul>
+        <li>Every Wand feature</li>
+        <li>Claude, GPT or Gemini, any model</li>
+        <li>Your AI company bills you for use</li>
       </ul>
       <a class="btn gh" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe">Download for Windows</a>
     </div>
   </div>
-  <p class="trial">Download Wand, and the <b>7-day trial of everything</b> starts the first time you use it. Upgrade inside the app when you're ready.</p>
+  <p class="trial">Every feature means everything: <b>Full auto</b>, automations, Google, Telegram, skills and screen control. Upgrade inside the app anytime.</p>
 </div></section>
 
 <section class="band" id="faq"><div class="wrap">
   <div class="eyebrow" style="text-align:center">FAQ</div>
   <h2 style="text-align:center;margin-bottom:36px">Questions people ask</h2>
   <div class="faq">
-    <details><summary>Do I need an AI account?</summary><p>Yes, for now. Wand works with the AI company you pick: Anthropic (Claude), OpenAI (GPT) or Google (Gemini). The setup guide walks you through getting a key from one of them. That company bills you directly for what you use, separately from Wand's plan.</p></details>
-    <details><summary>Is my data private?</summary><p>Wand runs on your PC. Your chats, files, memory and settings stay there. To do a task, what you ask and the content Wand reads are sent to the AI company you chose. Wand has no ads, and you can turn off its anonymous usage counts. The <a href="https://wandassistant.com/privacy.html">Privacy Policy</a> has the details.</p></details>
+    <details><summary>Do I need an AI account or API key?</summary><p>No. Wand's AI (Claude Haiku by Anthropic) is built in, and every plan includes some each month. If you'd rather use your own Claude, GPT or Gemini key and pick any model, choose the Bring your own AI plan; that AI company bills you for what you use.</p></details>
+    <details><summary>What is a token?</summary><p>Tokens are how AI use is measured: roughly, pieces of words that Wand reads and writes. A short task uses a few thousand tokens; a long one that reads web pages or your screen uses more. The amounts on each plan are approximate.</p></details>
+    <details><summary>Is my data private?</summary><p>Wand runs on your PC. Your chats, files, memory and settings stay there. To do a task, what you ask and the content Wand reads are sent to the AI: with Wand's AI, through Wand's server (which doesn't store it) to Anthropic; with your own key, to the AI company you chose. Wand has no ads, and you can turn off its anonymous usage counts. The <a href="https://wandassistant.com/privacy.html">Privacy Policy</a> has the details.</p></details>
     <details><summary>Will it do things without asking me?</summary><p>Only if you want it to. You choose: ask before every step, ask only before changes, or Full auto. Sending, deleting and paying always show you what's about to happen first, unless you've chosen Full auto.</p></details>
-    <details><summary>What happens when the trial ends?</summary><p>Wand moves to the Free plan, and your chats, files and skills stay. Upgrade anytime from the Upgrade button in the app.</p></details>
+    <details><summary>What happens when my monthly AI runs out?</summary><p>Wand's AI pauses until the next month, and your chats, files and skills stay. You can upgrade anytime from the button at the top of the app. Unused AI doesn't carry over.</p></details>
     <details><summary>Can I cancel anytime?</summary><p>Yes. Manage or cancel your subscription from the customer portal linked in your receipt email. You keep your plan until the end of the period you paid for.</p></details>
     <details><summary>Does it work on Mac?</summary><p>Not yet. Wand runs on Windows 10 and 11. Mac and Linux are planned.</p></details>
     <details><summary>Where can I give feedback or get help?</summary><p>Message us on <a href="https://www.facebook.com/profile.php?id=61597625861328">Facebook</a>, or email <a href="mailto:support@wandassistant.com">support@wandassistant.com</a>.</p></details>
@@ -282,7 +289,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <section class="band" id="download"><div class="wrap">
   <h2>Get Wand</h2>
-  <p class="sub">Free to download. Set up in a few minutes with a step-by-step guide.</p>
+  <p class="sub">Free to download. AI included, so you can start in a minute.</p>
   <div class="cta">
     <a class="btn cy" href="https://github.com/wwang72/wand-releases/releases/latest/download/Wand-Setup.exe"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2.4 6.7 1.6V7.6H1zM7.6 1.5 15 .5V7.6H7.6zM1 8.4H6.7v6L1 13.6zM7.6 8.4H15v7.1l-7.4-1z"/></svg>Download for Windows</a>
   </div>
@@ -312,7 +319,7 @@ const F=[
 document.getElementById("feat").innerHTML=F.map(([i,t,d])=>`<div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${I[i]}</svg><h3>${t}</h3><p>${d}</p></div>`).join("");
 const V=[
  ["1","One command","Say what you want once. No switching apps, no copy and paste."],
- ["Any","Any model","Use Claude, GPT or Gemini, and switch whenever you like."],
+ ["Any","AI included","Claude is built in. Or bring your own Claude, GPT or Gemini key."],
  ["You","You stay in charge","Wand shows every step and asks before it sends, buys or deletes."]
 ];
 document.getElementById("vis").innerHTML=V.map(([n,t,d])=>`<div><div class="n">${n}</div><h3>${t}</h3><p>${d}</p></div>`).join("");

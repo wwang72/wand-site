@@ -13,39 +13,24 @@ p,li{color:#cfd6e6}ul{padding-left:22px}footer{border-top:1px solid var(--line);
 </style><script src="/stats.js" defer></script></head><body>
 <header><a class="brand" href="/"><img src="logo.svg" alt="" width="24" height="24" style="vertical-align:-5px;margin-right:8px">Wand</a><nav><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></nav></header>
 <main><h1>Wand Privacy Policy</h1>
-<p>Effective December 21, 2026</p>
-<p>Short version: Wand runs on your computer. We don&#x27;t collect your data. Wand sends us only anonymous usage counts, which you can turn off. What you ask Wand to do is sent to the AI provider you chose so that it can answer.</p>
+<p>Effective December 22, 2026</p>
+<p>Short version: Wand runs on your computer. We don&#x27;t collect your data. What you ask Wand to do is sent to the AI so that it can answer: with Wand&#x27;s AI, it passes through Wand&#x27;s server to Anthropic without being stored; with your own key, it goes straight to the provider you chose. Wand also sends us anonymous usage counts, which you can turn off.</p>
 <h2>1. What stays on your computer</h2>
-<ul>
-<li>Your chats, Wand&#x27;s memory, your skills and your settings are saved as files in your Windows user folder (%APPDATA%\Wand).</li>
-<li>Your API keys, your Wand license key and your Google sign-in (if connected) are encrypted with Windows&#x27; built-in protection (DPAPI) and stored only on this computer.</li>
-<li>None of this is sent to us. Wand has no ads and no tracking of what you do. The only thing it sends us is the anonymous usage counts in section 6, which you can turn off.</li>
-</ul>
-<h2>2. What is sent to your AI provider</h2>
-<p>So that the AI can work, Wand sends your provider (Anthropic, OpenAI or Google, whichever you choose):</p>
-<ul>
-<li>your messages and the chat history;</li>
-<li>results of the actions Wand takes, such as command output and file contents it reads;</li>
-<li>screenshots of your screen when Wand is controlling it, which can show anything visible, including other apps, messages and personal information;</li>
-<li>the contents of Wand&#x27;s memory and skills when they&#x27;re relevant.</li>
-</ul>
+<ul><li>Your chats, Wand&#x27;s memory, your skills and your settings are saved as files in your Windows user folder (%APPDATA%\Wand).</li><li>Your API keys, your Wand license key and your Google sign-in (if connected) are encrypted with Windows&#x27; built-in protection (DPAPI) and stored only on this computer.</li><li>None of this is stored by us. Wand has no ads and no tracking of what you do. When you use Wand&#x27;s AI, your requests pass through Wand&#x27;s server on their way to Anthropic (section 2); apart from that, the only thing Wand sends us is the anonymous usage counts in section 6, which you can turn off.</li></ul>
+<h2>2. What is sent to the AI</h2>
+<p>So that the AI can work, Wand sends the AI provider (Anthropic for Wand&#x27;s AI; with your own key, Anthropic, OpenAI or Google, whichever you choose):</p>
+<ul><li>your messages and the chat history;</li><li>results of the actions Wand takes, such as command output and file contents it reads;</li><li>screenshots of your screen when Wand is controlling it, which can show anything visible, including other apps, messages and personal information;</li><li>the contents of Wand&#x27;s memory and skills when they&#x27;re relevant.</li></ul>
 <p>Your provider handles this data under its own privacy policy and data settings. Check its policy, especially for how long it keeps data and whether it uses data for training.</p>
+<p>Wand&#x27;s AI: these requests go from your computer to Wand&#x27;s server, which forwards them to Anthropic under our account and passes the replies back. Our server doesn&#x27;t store or log the content of your requests or replies. It keeps only what it needs to run your plan: a one-way fingerprint of your license key (or, on Free, of a device ID made from your computer&#x27;s Windows ID), how much AI you&#x27;ve used, and, for new Free devices, your IP address for 24 hours to stop free credit being collected many times. It also sends Anthropic a random ID for you (an Anthropic &quot;user profile&quot;) that holds no personal details, so that any safety action applies to you alone. Anthropic handles the requests under its commercial terms and privacy policy.</p>
 <h2>3. Web access</h2>
 <p>When Wand searches or opens web pages, those requests go to the search service or website involved, either directly from your computer or through your AI provider.</p>
 <h2>4. Google user data (only if you connect Google)</h2>
 <p>Connecting Google is optional. You do it in Settings → Connected apps by signing in with Google and approving the access listed below.</p>
 <p>What Wand can access:</p>
-<ul>
-<li>Google Docs: the text and formatting of documents you ask Wand to read, create or edit.</li>
-<li>Google Sheets: the cells, formulas and sheet names of spreadsheets you ask Wand to read, create or edit.</li>
-<li>Google Slides: the slides, text and images of presentations you ask Wand to read, create or edit.</li>
-<li>Google Calendar: your calendars and their events (titles, times, locations, descriptions and attendees), to read, create, change or delete events when you ask.</li>
-<li>Google Drive: only files that Wand itself creates for you. Wand can&#x27;t see your other Drive files.</li>
-<li>Your Google account&#x27;s email address, to show which account is connected.</li>
-</ul>
+<ul><li>Google Docs: the text and formatting of documents you ask Wand to read, create or edit.</li><li>Google Sheets: the cells, formulas and sheet names of spreadsheets you ask Wand to read, create or edit.</li><li>Google Slides: the slides, text and images of presentations you ask Wand to read, create or edit.</li><li>Google Calendar: your calendars and their events (titles, times, locations, descriptions and attendees), to read, create, change or delete events when you ask.</li><li>Google Drive: only files that Wand itself creates for you. Wand can&#x27;t see your other Drive files.</li><li>Your Google account&#x27;s email address, to show which account is connected.</li></ul>
 <p>Wand doesn&#x27;t access your Gmail, contacts or any other Google data.</p>
 <p>How Wand uses it: only to do the task you ask for in the chat, such as editing a document or adding a calendar event. Wand reads or changes your Google data only when a task needs it, and in &quot;Ask before changes&quot; mode it asks you before every change.</p>
-<p>Who it&#x27;s shared with: to do the task, the Google data involved is sent to the AI provider you chose in Wand (Anthropic, OpenAI or Google) as part of your conversation, the same way as anything else Wand reads for you. It isn&#x27;t shared with anyone else. We, the developer of Wand, never receive it: Wand has no servers that collect your data.</p>
+<p>Who it&#x27;s shared with: to do the task, the Google data involved is sent to the AI as part of your conversation, the same way as anything else Wand reads for you: with Wand&#x27;s AI, it passes through Wand&#x27;s server to Anthropic; with your own key, it goes to the provider you chose (Anthropic, OpenAI or Google). It isn&#x27;t shared with anyone else. Our server forwards it without storing or reading it, and we, the developer of Wand, never otherwise receive it.</p>
 <p>What we don&#x27;t do: we don&#x27;t sell Google user data, use it for advertising, use it to build profiles, or use it to develop or train AI models. No person reads it, unless you send it to us yourself for support.</p>
 <p>Storage and retention: your Google sign-in token is encrypted with Windows&#x27; built-in protection (DPAPI) and stored only on your computer. Google data that Wand reads appears in that chat&#x27;s history, which is saved only on your computer until you delete the chat. All communication with Google uses encrypted HTTPS.</p>
 <p>Removing access and deleting data: click Disconnect in Settings → Connected apps, which deletes the token and revokes Wand&#x27;s access with Google. You can also remove Wand at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Delete chats from the sidebar to delete Google data shown in them, or uninstall Wand and delete %APPDATA%\Wand to delete everything.</p>
@@ -54,22 +39,12 @@ p,li{color:#cfd6e6}ul{padding-left:22px}footer{border-top:1px solid var(--line);
 <p>If you connect Telegram in Settings → Chat apps, you create your own Telegram bot and link it to your Telegram chat. The messages and files you send to that bot, Wand&#x27;s replies, approval requests, and automation results (including files Wand made) travel through Telegram&#x27;s servers under Telegram&#x27;s privacy policy. Wand stores your bot&#x27;s token encrypted on this computer, and only the one chat you linked with a code can use your Wand. We never receive these messages. Disconnect anytime in Settings → Chat apps; you can also delete the bot with @BotFather.</p>
 <h2>6. Anonymous usage statistics</h2>
 <p>So we know how many people use Wand and which features help, Wand sends anonymous usage counts to PostHog, our analytics provider. It sends:</p>
-<ul>
-<li>that Wand was used that day;</li>
-<li>that a message was sent, with the AI company, the permission mode, and whether it came from the app or Telegram;</li>
-<li>that an automation ran, and whether it finished;</li>
-<li>which built-in template skill was used (a skill you made is counted only as &quot;custom&quot;).</li>
-</ul>
+<ul><li>that Wand was used that day;</li><li>that a message was sent, with the AI company, the permission mode, and whether it came from the app or Telegram;</li><li>that an automation ran, and whether it finished;</li><li>which built-in template skill was used (a skill you made is counted only as &quot;custom&quot;).</li></ul>
 <p>Each event also includes Wand&#x27;s version, your Windows version, your plan, and a random ID created on your computer. That ID isn&#x27;t linked to your name, email, license key or anything else about you. Wand never sends your messages, Wand&#x27;s replies, file names, file contents, contacts or anything you type. Location lookup is turned off, and our analytics project is set to discard IP addresses. To turn it off, untick &quot;Share anonymous usage stats&quot; in Settings → Privacy. Anything not yet sent is deleted.</p>
 <h2>7. Payments and license checks</h2>
-<p>When you buy a plan, Polar (polar.sh) processes your payment and handles your billing details under its own privacy policy; we never see your card number. To confirm your plan, Wand sends your license key and this computer&#x27;s name to Polar when you activate it and every few hours after that.</p>
+<p>When you buy a plan, Polar (polar.sh) processes your payment and handles your billing details under its own privacy policy; we never see your card number. To confirm your plan, Wand sends your license key and this computer&#x27;s name to Polar when you activate it and every few hours after that. When you use Wand&#x27;s AI, our server also checks your license key with Polar.</p>
 <h2>8. Your choices</h2>
-<ul>
-<li>Close sensitive apps and windows before letting Wand control your screen.</li>
-<li>Use &quot;Ask every step&quot; to approve each action, including each screenshot.</li>
-<li>Delete a chat from the sidebar, or delete files in the Memory, Skills and Workspace folders (Settings → Wand&#x27;s files).</li>
-<li>To remove everything, uninstall Wand and delete %APPDATA%\Wand.</li>
-</ul>
+<ul><li>Close sensitive apps and windows before letting Wand control your screen.</li><li>Use &quot;Ask every step&quot; to approve each action, including each screenshot.</li><li>Delete a chat from the sidebar, or delete files in the Memory, Skills and Workspace folders (Settings → Wand&#x27;s files).</li><li>To remove everything, uninstall Wand and delete %APPDATA%\Wand.</li></ul>
 <h2>9. Children</h2>
 <p>Wand isn&#x27;t intended for anyone under 18.</p>
 <h2>10. Changes</h2>

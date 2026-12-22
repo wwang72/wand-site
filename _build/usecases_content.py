@@ -1,5 +1,5 @@
 # Content for the Use cases pages. Keep claims to what Wand actually does.
-F = '<span class="plan">Full plan</span>'
+F = ''  # plan tags removed in v0.4: every plan has every feature
 
 def say(t): return f'<div class="say">{t}</div>'
 
@@ -20,7 +20,7 @@ dict(
 <h2>1. Walk into every call prepared</h2>
 <p>Before a first call you want the basics: what the company does, how big it is, what's changed recently, and whether they've bought from you before. Wand reads their website and recent news, checks your own order sheet, and writes it up on one page.</p>
 {say("Research Harbor Tile Co. before my 2pm call. Check their website and recent news, look them up in my Sales sheet, and write a one-page brief with three questions I should ask.")}
-<p>The brief is saved in Wand's <strong>Space</strong>, so you can open it again from the app, or put it in a Google Doc if you've connected Google {F}.</p>
+<p>The brief is saved in Wand's <strong>Space</strong>, so you can open it again from the app, or put it in a Google Doc if you've connected Google.</p>
 
 <h2>2. Turn rough call notes into a follow-up</h2>
 <p>Type or paste your notes the way you wrote them, typos and all. Wand turns them into a clear follow-up email with the next steps you agreed, and a short summary for your CRM.</p>
@@ -37,12 +37,12 @@ dict(
 {say("In my Pipeline sheet: Harbor Tile moved to 'Quote sent', value $6,200, next step 'call Thursday'.")}
 
 <h2>5. Get a morning list of deals going quiet</h2>
-<p>This is where <strong>Automations</strong> {F} come in: a request Wand runs on its own on a schedule. Each automation keeps its own log, so you can see what it found every day.</p>
+<p>This is where <strong>Automations</strong> come in: a request Wand runs on its own on a schedule. Each automation keeps its own log, so you can see what it found every day.</p>
 {say("Every weekday at 8am, check my Pipeline sheet for deals with no activity in 7 days and list them with the last note and a suggested next step.")}
-<p>Connect <strong>Telegram</strong> {F} and the list arrives on your phone before you get to your desk. You can reply from Telegram too, for example "draft a check-in email for the first three".</p>
+<p>Connect <strong>Telegram</strong> and the list arrives on your phone before you get to your desk. You can reply from Telegram too, for example "draft a check-in email for the first three".</p>
 
 <h2>Staying in charge</h2>
-<p>You pick how much Wand does on its own. <em>Ask every step</em> shows you each action first. <em>Ask before changes</em> lets it read and research freely but stops before it sends, saves or edits anything. <em>Full auto</em> {F} lets it finish the job without stopping. Most people start in the middle and loosen up once they trust it.</p>
+<p>You pick how much Wand does on its own. <em>Ask every step</em> shows you each action first. <em>Ask before changes</em> lets it read and research freely but stops before it sends, saves or edits anything. <em>Full auto</em> lets it finish the job without stopping. Most people start in the middle and loosen up once they trust it.</p>
 <p>Wand remembers the things you tell it to remember, like your sign-off, your discount rules or which sheet is the real pipeline, so you don't repeat yourself.</p>
 
 <h2>Where to start</h2>
@@ -64,7 +64,7 @@ dict(
   answer="7 items need a look: 4 card fees missing from the ledger, 2 deposits a day off, and 1 duplicate entry on Nov 14. Details are in the 'Unmatched' tab."),
  body=f"""
 <p>Finance work is full of jobs where the thinking takes five minutes and the copying takes two hours. Matching a bank export to the books. Putting 300 card transactions into categories. Working out who owes you money and for how long. Turning a trial balance into something the owner will actually read.</p>
-<p>Wand works <strong>inside</strong> your spreadsheets. It opens Excel workbooks on your PC, or Google Sheets {F}, writes real formulas, adds tabs, and saves. You see every change, and you decide what's final.</p>
+<p>Wand works <strong>inside</strong> your spreadsheets. It opens Excel workbooks on your PC, or Google Sheets, writes real formulas, adds tabs, and saves. You see every change, and you decide what's final.</p>
 
 <h2>1. Reconcile the bank export</h2>
 <p>Download the month's transactions from your bank as CSV, drop the file into Wand, and point it at your ledger.</p>
@@ -81,13 +81,13 @@ dict(
 <p>The emails come to you as drafts. If you want, Wand can send them from your webmail with screen control, after you approve each one.</p>
 
 <h2>4. Build the monthly report</h2>
-<p>Turn the numbers into a short report: revenue and costs against budget, the three biggest changes, and a sentence or two on why. Wand can build it as a Word document, a PowerPoint deck, or Google Docs and Slides {F}.</p>
+<p>Turn the numbers into a short report: revenue and costs against budget, the three biggest changes, and a sentence or two on why. Wand can build it as a Word document, a PowerPoint deck, or Google Docs and Slides.</p>
 {say("Make a 5-slide monthly report from the Summary tab in Budget.xlsx: revenue vs budget, top 3 cost variances with a one-line explanation each, cash position, and next month's watch list.")}
 
 <h2>5. Put the routine checks on a schedule</h2>
-<p>With <strong>Automations</strong> {F}, recurring checks run without you asking:</p>
+<p>With <strong>Automations</strong>, recurring checks run without you asking:</p>
 {say("Every Monday at 9am, check the Invoices sheet for anything that became overdue last week and send me the list.")}
-<p>With Telegram connected {F}, the list goes straight to your phone.</p>
+<p>With Telegram connected, the list goes straight to your phone.</p>
 
 <h2>What Wand should and shouldn't do</h2>
 <div class="callout"><b>You stay the accountant.</b> Wand prepares, matches and drafts. It doesn't make accounting decisions, and it's not tax or financial advice. Review its work before anything is filed, paid or sent.</div>
@@ -117,7 +117,7 @@ dict(
 <h2>1. Know what to reorder before you run out</h2>
 <p>If stock lives in a spreadsheet, Wand can compare it with your reorder points and recent sales, then draft the purchase orders.</p>
 {say("Check the Inventory sheet. For every item below its reorder point, work out weeks of cover from the last 8 weeks of sales, and draft a PO in my PO template for anything under 2 weeks.")}
-<p>Make it an <strong>Automation</strong> {F} that runs every morning, and turn on Telegram {F} to get the result on your phone. You only hear about the items that matter.</p>
+<p>Make it an <strong>Automation</strong> that runs every morning, and turn on Telegram to get the result on your phone. You only hear about the items that matter.</p>
 
 <h2>2. Compare supplier prices</h2>
 <p>Wand can visit supplier websites, look up the items you buy, and put the prices side by side.</p>
@@ -130,7 +130,7 @@ dict(
 <p>Wand lists the changes before it makes them. Everything it creates or edits also shows up in <strong>Space</strong>, so you can find it later.</p>
 
 <h2>4. Write procedures people will actually follow</h2>
-<p>Talk Wand through how a job is done, in your own words, and it writes a clear step-by-step SOP in Word or Google Docs {F}.</p>
+<p>Talk Wand through how a job is done, in your own words, and it writes a clear step-by-step SOP in Word or Google Docs.</p>
 {say("Turn these notes into a one-page SOP for receiving a delivery, with a checklist at the end: …")}
 
 <h2>5. One daily report from five places</h2>
@@ -159,11 +159,11 @@ dict(
 <h2>1. Keep an eye on competitors</h2>
 <p>Wand visits the websites you name, reads what's there, and compares it with what it found last time.</p>
 {say("Every Monday, check the websites of Coastline Floors, Urban Plank and Oakline for new offers, prices or products, and add what changed to my Competitor Watch sheet.")}
-<p>As an <strong>Automation</strong> {F}, it runs every week and keeps a running log, so you notice trends, not just this week's sale.</p>
+<p>As an <strong>Automation</strong>, it runs every week and keeps a running log, so you notice trends, not just this week's sale.</p>
 
 <h2>2. Plan the content calendar</h2>
 {say("Make a content calendar for March in a new Google Sheet: 3 posts a week across Instagram and Facebook, around our spring sale, with a topic, a hook and a call to action for each.")}
-<p>Google Sheets needs the Google connection {F}. Excel works the same way on your PC.</p>
+<p>Google Sheets needs the Google connection. Excel works the same way on your PC.</p>
 
 <h2>3. First drafts in your voice</h2>
 <p>Give Wand a few things you've written before and ask it to remember your style. Its <strong>memory</strong> keeps notes like "short sentences, no exclamation marks, always mention free measuring" so you don't repeat them.</p>
@@ -206,7 +206,7 @@ dict(
 {say("For each CV in this folder, fill a row in a new sheet: name, years in flooring installation, licences held, earliest start date, and which of the 5 must-haves in job-ad.docx they clearly meet. Don't score or rank them.")}
 
 <h2>2. Schedule interviews</h2>
-<p>With Google Calendar connected {F}, Wand finds open time and drafts the invites. It asks before anything goes on your calendar or out to a candidate.</p>
+<p>With Google Calendar connected, Wand finds open time and drafts the invites. It asks before anything goes on your calendar or out to a candidate.</p>
 {say("Find 45-minute slots for 4 interviews next Tue to Thu, avoiding my meetings, and draft invites with the video link.")}
 
 <h2>3. Onboarding plans and letters</h2>
@@ -216,7 +216,7 @@ dict(
 <h2>4. Keep policies and trackers current</h2>
 <p>Leave balances, training due dates and certification expiries usually live in a spreadsheet that's never quite up to date.</p>
 {say("Every Monday, check the Training sheet and list anyone whose forklift certification expires in the next 60 days.")}
-<p>That's an <strong>Automation</strong> {F}. Results can go to your phone through Telegram {F}.</p>
+<p>That's an <strong>Automation</strong>. Results can go to your phone through Telegram.</p>
 
 <h2>Privacy</h2>
 <p>Employee and candidate information is personal data. Wand keeps your files on your PC. The text it reads to do a task is sent to the AI company you chose (Anthropic, OpenAI or Google) under their terms. Only give Wand what the task needs, and follow your own data rules. Our <a href="/privacy.html">Privacy Policy</a> explains what Wand does with data.</p>
@@ -238,7 +238,7 @@ dict(
 <p>Good support is fast, accurate and kind. The accurate part is usually where time goes: finding the right page in the product guide, checking the order, and making sure the answer matches what you told the last customer.</p>
 
 <h2>1. Drafts based on your own docs</h2>
-<p>Keep your product guides, FAQs and policies in a folder, or in Google Docs {F}, and tell Wand to answer from those, not from general knowledge.</p>
+<p>Keep your product guides, FAQs and policies in a folder, or in Google Docs, and tell Wand to answer from those, not from general knowledge.</p>
 {say("Using only our Product Guide and Returns Policy, draft a reply to this customer: … If the documents don't answer it, say so instead of guessing.")}
 <p>Ask Wand to <strong>remember</strong> your tone ("warm, short, sign off as the Harbor team") and it will use it every time.</p>
 
@@ -252,7 +252,7 @@ dict(
 <h2>4. A weekly report of what customers are asking</h2>
 <p>Export last week's tickets from your help desk as CSV.</p>
 {say("From this ticket export, group last week's tickets by topic, count them, compare with the week before, and list the 3 issues that grew the most with an example of each.")}
-<p>Run it every Monday as an <strong>Automation</strong> {F}, using the latest export in a folder you choose.</p>
+<p>Run it every Monday as an <strong>Automation</strong>, using the latest export in a folder you choose.</p>
 
 <h2>Keep a human on the send button</h2>
 <div class="callout"><b>Review before replying.</b> Wand drafts; you send. For refunds, complaints or anything with legal or safety weight, read the reply carefully, and keep Wand on <em>Ask before changes</em> so nothing goes out on its own.</div>
@@ -274,9 +274,9 @@ dict(
 <p>Picture a sales manager at a flooring distributor with six reps, a team pipeline in Google Sheets, a weekly team meeting, one-on-ones and a monthly forecast for the owner. Selling and coaching are the job. Collecting the numbers for them is the chore, and it's the chore Wand is good at. The same approach works for any manager. Swap "deals" for "projects" or "tickets".</p>
 
 <h2>Monday, 7:30am: the briefing is already there</h2>
-<p>Set it up once as an <strong>Automation</strong> {F}:</p>
+<p>Set it up once as an <strong>Automation</strong>:</p>
 {say("Every weekday at 7:30am, brief me: yesterday's sales by rep from the Sales sheet, deals with no activity in 7 days, and today's meetings. Keep it under 10 lines.")}
-<p>With Telegram connected {F}, it arrives on your phone. Reply "draft a nudge to Jordan about his three stalled deals" and Wand starts on it at your desk.</p>
+<p>With Telegram connected, it arrives on your phone. Reply "draft a nudge to Jordan about his three stalled deals" and Wand starts on it at your desk.</p>
 
 <h2>Monday, 9am: pipeline review in minutes</h2>
 {say("Review the team Pipeline sheet: total by stage and by rep, deals that slipped their close date, and anything over $10k with no next step. Put it in a new tab called Review.")}
@@ -294,13 +294,13 @@ dict(
 
 <h2>Month-end: the forecast</h2>
 {say("Make a 1-page forecast for the owner: this month's sales vs target, next month's weighted pipeline by rep (using the probabilities in the Stage tab), top 3 deals to watch, and risks. Also make a 4-slide version.")}
-<p>Wand builds it in Word and PowerPoint on your PC, or in Google Docs and Slides {F}.</p>
+<p>Wand builds it in Word and PowerPoint on your PC, or in Google Docs and Slides.</p>
 <div class="callout"><b>Check before it goes up the chain.</b> Wand's maths is in the spreadsheet where you can check it, but the forecast has your name on it. Read it, adjust the judgement calls, then send.</div>
 
 <h2>Delegate with confidence</h2>
 <ul>
-<li><strong>Choose how independent Wand is:</strong> ask every step, ask before changes, or Full auto {F}.</li>
-<li><strong>Approve from anywhere:</strong> when Wand needs your OK while you're with a customer, Telegram {F} shows Allow and Deny buttons.</li>
+<li><strong>Choose how independent Wand is:</strong> ask every step, ask before changes, or Full auto.</li>
+<li><strong>Approve from anywhere:</strong> when Wand needs your OK while you're with a customer, Telegram shows Allow and Deny buttons.</li>
 <li><strong>A log of every run:</strong> each automation keeps its history, so you can check its work.</li>
 </ul>
 
@@ -322,15 +322,15 @@ dict(
 
 <h2>1. Know who's late, on the 5th of every month</h2>
 {say("On the 5th of every month at 9am, compare the Rent Roll sheet with this month's payments and list every unit with an unpaid balance: tenant, amount and days late. Draft a polite reminder for each.")}
-<p>That's an <strong>Automation</strong> {F}. You review the reminders, and nothing is sent until you say so.</p>
+<p>That's an <strong>Automation</strong>. You review the reminders, and nothing is sent until you say so.</p>
 <div class="callout"><b>Formal notices are different.</b> Wand can draft a friendly reminder. Legal notices, like pay-or-quit notices and late fees, must follow your local landlord-tenant law, so use your approved forms and have them checked.</div>
 
 <h2>2. Sort maintenance requests</h2>
-<p>Paste in the requests from email or texts, or have them sent to Wand on Telegram {F}, and Wand logs each one.</p>
+<p>Paste in the requests from email or texts, or have them sent to Wand on Telegram, and Wand logs each one.</p>
 {say("Add these repair requests to the Maintenance sheet with unit, problem, urgency (emergency, soon or routine) and a suggested vendor from my Vendors tab. Flag anything involving water, gas, heat or electrical as urgent.")}
 
 <h2>3. Schedule vendors and inspections</h2>
-<p>With Google Calendar connected {F}, Wand can find time, put the visit on the calendar, and draft the notice to the tenant.</p>
+<p>With Google Calendar connected, Wand can find time, put the visit on the calendar, and draft the notice to the tenant.</p>
 {say("Book the plumber for Unit 4A's leak tomorrow morning if I'm free, add it to my calendar, and draft an entry notice for the tenant.")}
 
 <h2>4. Plan lease renewals early</h2>
@@ -342,7 +342,7 @@ dict(
 
 <h2>6. Owner statements without the late night</h2>
 {say("Make November statements for each owner: rent collected, expenses from the Maintenance sheet, management fee at 8%, and net payout. One PDF per owner, plus a summary sheet.")}
-<p>Wand builds them in Excel and Word on your PC, or in Google Sheets and Docs {F}, and saves them in <strong>Space</strong> so you can find them next month.</p>
+<p>Wand builds them in Excel and Word on your PC, or in Google Sheets and Docs, and saves them in <strong>Space</strong> so you can find them next month.</p>
 
 <h2>Fair and careful</h2>
 <ul>
