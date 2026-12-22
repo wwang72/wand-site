@@ -99,6 +99,7 @@ def head(title, desc, path):
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/logo.png">
 <style>{CSS}</style>
+<script src="/stats.js" defer></script>
 </head>
 <body>
 <nav><div class="wrap">
